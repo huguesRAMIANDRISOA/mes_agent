@@ -1,0 +1,30 @@
+# compose.yaml — Ollama et l'agent sur un réseau INTERNE : aucun des deux n'a de route vers internet.
+#
+# Existe-t-il déjà un outil qui fait cela ? Oui : « internal: true » de Docker Compose. La commande du
+# projet 6 bis (docker run --add-host=host.docker.internal:host-gateway) n'isole rien : --add-host
+# ajoute une ligne à /etc/hosts, et le conteneur reste sur le réseau par défaut, qui sort sur internet.
+services:
+  ollama:
+    image: ollama/ollama
+    volumes: ["modeles:/root/.ollama"]
+    networks: [interne]
+  agent:
+    build: .
+    image: agent-codage
+    environment:
+      MODELE: ${MODELE:-ollama:qwen3:8b}
+      OLLAMA_HOST: http://ollama:11434
+    volumes:
+      - ${DEPOT:-./mon_depot}:/travail
+      - ./sorties:/sorties
+    networks: [interne]
+    depends_on: [ollama]
+    stdin_open: true     # l'agent pose des questions au clavier (« Appliquer ? [o/n] »)
+    tty: true
+networks:
+  interne:
+    internal: true
+volumes:
+  modeles:
+    external: true       # créé à l'étape 0 (une fois, avec internet), AVANT de couper le réseau
+    name: modeles_ollama

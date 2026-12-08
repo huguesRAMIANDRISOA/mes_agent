@@ -1,0 +1,4 @@
+.env
+reception.db
+.venv/
+__pycache__/

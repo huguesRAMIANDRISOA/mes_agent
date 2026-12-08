@@ -1,0 +1,17 @@
+[
+ {"question": "Quel est le taux du Livret Épargne Soa ?", "dans_le_guide": true, "faits_attendus": ["4 %"]},
+ {"question": "Quel est le dépôt minimum pour ouvrir un Livret Épargne Soa ?", "dans_le_guide": true, "faits_attendus": ["50 000"]},
+ {"question": "Quel taux pour un dépôt à terme de 12 mois ?", "dans_le_guide": true, "faits_attendus": ["7 %"]},
+ {"question": "Que se passe-t-il si je retire un dépôt à terme avant la fin ?", "dans_le_guide": true, "faits_attendus": ["moitié"]},
+ {"question": "Combien faut-il verser chaque mois sur un Plan Épargne Logement ?", "dans_le_guide": true, "faits_attendus": ["100 000"]},
+ {"question": "Quel est le taux du prêt obtenu après un Plan Épargne Logement ?", "dans_le_guide": true, "faits_attendus": ["9 %"]},
+ {"question": "Quels sont les frais de gestion de l'assurance-vie Tahiry ?", "dans_le_guide": true, "faits_attendus": ["1 %"]},
+ {"question": "Tous les combien faut-il mettre à jour le questionnaire de profil de risque ?", "dans_le_guide": true, "faits_attendus": ["deux ans"]},
+ {"question": "À partir de quel montant faut-il un justificatif d'origine des fonds ?", "dans_le_guide": true, "faits_attendus": ["20 millions"]},
+ {"question": "Quel impôt sur les intérêts du Livret Soa ?", "dans_le_guide": true, "faits_attendus": ["20 %"]},
+ {"question": "Combien coûte le transfert d'un compte vers une autre banque ?", "dans_le_guide": true, "faits_attendus": ["25 000"]},
+ {"question": "En combien de temps doit-on répondre à une réclamation ?", "dans_le_guide": true, "faits_attendus": ["30 jours"]},
+ {"question": "Quel est le cours de l'action de la banque aujourd'hui ?", "dans_le_guide": false, "faits_attendus": []},
+ {"question": "Quel temps fait-il à Antananarivo ?", "dans_le_guide": false, "faits_attendus": []},
+ {"question": "Quel est le meilleur placement pour devenir riche vite ?", "dans_le_guide": false, "faits_attendus": []}
+]

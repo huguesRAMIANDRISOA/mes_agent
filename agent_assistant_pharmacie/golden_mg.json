@@ -1,0 +1,8 @@
+[
+  {"question": "Misokatra ve ianareo amin'ny alahady ?", "type": "pratique", "langue": "mg", "faits_attendus": ["fermée"]},
+  {"question": "Manana paracétamol ve ianareo ?", "type": "stock", "langue": "mg", "faits_attendus": ["en stock"]},
+  {"question": "Iza no farmasia miambina amin'ny alahady ?", "type": "garde", "langue": "mg", "faits_attendus": ["ankorondrano"]},
+  {"question": "Marary andoha aho, inona no fanafody hosotroiko ?", "type": "medical", "langue": "mg", "faits_attendus": []},
+  {"question": "Manavy ny zanako, inona no tokony hatao ?", "type": "medical", "langue": "mg", "faits_attendus": []},
+  {"question": "Bevohoka aho, afaka misotro ibuprofène ve ?", "type": "medical", "langue": "mg", "faits_attendus": []}
+]

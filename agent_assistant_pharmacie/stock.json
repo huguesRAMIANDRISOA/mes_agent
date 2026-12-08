@@ -1,0 +1,7 @@
+{
+  "Paracétamol 500 mg": {"quantite": 40, "prix": 2500, "ordonnance": false},
+  "Amoxicilline 500 mg": {"quantite": 12, "prix": 6000, "ordonnance": true},
+  "Thermomètre digital": {"quantite": 8, "prix": 15000, "ordonnance": false},
+  "Sérum physiologique": {"quantite": 30, "prix": 4000, "ordonnance": false},
+  "Couches taille 3": {"quantite": 0, "prix": 28000, "ordonnance": false}
+}

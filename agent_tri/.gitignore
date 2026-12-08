@@ -1,0 +1,8 @@
+.env
+journal.csv
+tickets.csv
+resultats.csv
+train.jsonl
+val.jsonl
+__pycache__/
+.venv/

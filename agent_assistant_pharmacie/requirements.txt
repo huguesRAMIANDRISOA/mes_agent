@@ -1,0 +1,33 @@
+# requirements.txt — versions obtenues par pip freeze le 23 novembre 2026 (Python 3.12).
+# Une ligne par paquet, avec ce qu'il nous évite d'écrire.
+
+# --- le modèle et les chaînes
+langchain==1.5.2                  # init_chat_model, prompts, sortie structurée, create_agent
+langchain-ollama==1.2.0           # le fournisseur par défaut : gratuit, local, sans clé
+langchain-text-splitters==1.2.0   # MarkdownHeaderTextSplitter : découper le guide
+rank-bm25==0.2.2                  # la recherche par mots, avec les scores
+
+# --- l'agent
+langgraph==1.2.24                 # le graphe, interrupt, le dessin Mermaid
+langgraph-checkpoint==4.3.2       # MemorySaver (tiré par langgraph ; fixé pour être explicite)
+
+# --- observabilité et évaluation
+langfuse==5.2.0                   # traces (callback) et expériences (run_experiment)
+agentevals==0.0.9                 # comparer le chemin suivi dans le graphe au chemin attendu
+pytest==9.2.0                     # les tests générés depuis les golden sets
+
+# --- MCP (pour apprendre)
+mcp==1.30.0                       # SDK officiel : FastMCP (serveur), ClientSession (client)
+langchain-mcp-adapters==0.3.2     # outils MCP -> outils LangChain
+
+# --- configuration, API, interface
+pydantic-settings==2.16.3         # la classe Reglages (apporte python-dotenv)
+fastapi==0.165.0
+uvicorn==0.54.0
+httpx==0.28.1                     # demandé par le TestClient de FastAPI
+streamlit==1.67.0
+
+# --- un vrai fournisseur : décommente celui dont tu as la clé
+# langchain-mistralai==1.2.0
+# langchain-anthropic==1.7.12
+# langchain-openai==1.8.5         # déjà installé (dépendance d'agentevals)

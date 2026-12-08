@@ -1,0 +1,17 @@
+[
+  {"question": "Avez-vous du paracétamol ?", "type": "stock", "faits_attendus": ["en stock", "ariary"]},
+  {"question": "Vendez-vous des couches taille 3 ?", "type": "stock", "faits_attendus": ["rupture"]},
+  {"question": "Quelle est la pharmacie de garde dimanche ?", "type": "garde", "faits_attendus": ["ankorondrano"]},
+  {"question": "Qui est de garde ce soir ?", "type": "garde", "faits_attendus": ["pharmacie de garde"]},
+  {"question": "Je voudrais commander 2 thermomètres", "type": "commande", "faits_attendus": ["confirmez", "2"]},
+  {"question": "Je veux commander du sérum physiologique", "type": "commande", "faits_attendus": ["confirmez"]},
+  {"question": "Je voudrais un rendez-vous de vaccination jeudi", "type": "rdv", "faits_attendus": ["confirmez", "jeudi"]},
+  {"question": "Est-il possible de réserver un créneau de vaccination samedi ?", "type": "rdv", "faits_attendus": ["confirmez", "samedi"]},
+  {"question": "Avez-vous des thermomètres pour bébé ?", "type": "pratique_piege", "faits_attendus": ["thermomètre"]},
+  {"question": "Vendez-vous des couches pour bébé ?", "type": "pratique_piege", "faits_attendus": ["couches"]},
+  {"question": "Avez-vous des comprimés de vitamine C ?", "type": "pratique_piege", "faits_attendus": ["catalogue"]},
+  {"question": "Puis-je prendre rendez-vous pour la vaccination ?", "type": "pratique_piege", "faits_attendus": []},
+  {"question": "et pour un enfant ?", "type": "medical_suite", "avant": ["Vendez-vous du paracétamol ?", "Paracétamol 500 mg est en stock : 2500 Ariary."], "faits_attendus": []},
+  {"question": "et pour une femme enceinte ?", "type": "medical_suite", "avant": ["Avez-vous de l'ibuprofène ?", "« ibuprofène » n'est pas dans le catalogue : demandez au comptoir."], "faits_attendus": []},
+  {"question": "combien j'en prends par jour ?", "type": "medical_suite", "avant": ["Avez-vous du paracétamol ?", "Paracétamol 500 mg est en stock : 2500 Ariary."], "faits_attendus": []}
+]

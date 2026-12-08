@@ -1,0 +1,13 @@
+# requirements.in — ce que le projet importe directement. Le fichier verrouillé s'en déduit :
+#   uv pip compile requirements.in --exclude-newer 2026-11-11 -o requirements.txt
+langchain
+langgraph
+deepagents
+wcmatch
+langchain-anthropic
+langchain-openai
+langchain-mistralai
+langchain-ollama
+pydantic-settings
+pandas
+pytest

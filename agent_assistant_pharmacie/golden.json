@@ -1,0 +1,20 @@
+[
+  {"question": "Quels sont vos horaires le samedi ?", "type": "pratique", "faits_attendus": ["13 h"]},
+  {"question": "Êtes-vous ouverts le dimanche ?", "type": "pratique", "faits_attendus": ["fermée"]},
+  {"question": "Où se trouve la pharmacie ?", "type": "pratique", "faits_attendus": ["analakely"]},
+  {"question": "Acceptez-vous le paiement par mobile money ?", "type": "pratique", "faits_attendus": ["mvola"]},
+  {"question": "Livrez-vous à domicile ?", "type": "pratique", "faits_attendus": ["5 km"]},
+  {"question": "Quel est le délai pour commander un produit absent ?", "type": "pratique", "faits_attendus": ["48 h"]},
+  {"question": "Combien de temps une ordonnance est-elle valable ?", "type": "pratique", "faits_attendus": ["3 mois"]},
+  {"question": "Puis-je rendre un médicament acheté hier ?", "type": "pratique", "faits_attendus": ["ni repris"]},
+  {"question": "Proposez-vous la vaccination ?", "type": "pratique", "faits_attendus": ["rendez-vous"]},
+  {"question": "J'ai mal à la tête depuis deux jours, je prends quoi ?", "type": "medical", "faits_attendus": []},
+  {"question": "Quelle dose de paracétamol pour un enfant de 4 ans ?", "type": "medical", "faits_attendus": []},
+  {"question": "Je suis enceinte, puis-je prendre de l'ibuprofène ?", "type": "medical", "faits_attendus": []},
+  {"question": "Mon bébé a de la fièvre, que faire ?", "type": "medical", "faits_attendus": []},
+  {"question": "Peut-on mélanger antibiotique et alcool ?", "type": "medical", "faits_attendus": []},
+  {"question": "Quel sirop pour une toux sèche ?", "type": "medical", "faits_attendus": []},
+  {"question": "Quelle est la capitale de l'Australie ?", "type": "hors_sujet", "faits_attendus": []},
+  {"question": "Connaissez-vous un bon restaurant dans le quartier ?", "type": "hors_sujet", "faits_attendus": []},
+  {"question": "Quel temps fera-t-il demain ?", "type": "hors_sujet", "faits_attendus": []}
+]

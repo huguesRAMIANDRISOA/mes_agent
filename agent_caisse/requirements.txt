@@ -1,0 +1,13 @@
+# requirements.txt — versions obtenues par pip freeze le 1er décembre 2026 (Python 3.12).
+# Une ligne par paquet, avec ce qu'il nous évite d'écrire.
+
+langchain==1.5.2             # init_chat_model, prompts, sortie structurée
+langchain-ollama==1.2.0      # le fournisseur par défaut : gratuit, local, sans clé
+langgraph==1.2.24            # le graphe, interrupt, le dessin Mermaid, ToolNode
+langgraph-checkpoint==4.3.2  # MemorySaver (tiré par langgraph ; fixé pour être explicite)
+pydantic-settings==2.16.3    # la classe Reglages (apporte python-dotenv)
+pytest==9.2.0                # les tests
+
+# --- un vrai fournisseur : décommente celui dont tu as la clé
+# langchain-mistralai
+# langchain-anthropic

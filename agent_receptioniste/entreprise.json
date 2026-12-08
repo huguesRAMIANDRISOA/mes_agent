@@ -1,0 +1,36 @@
+{
+  "entreprise": {
+    "nom": "Salon Ravinala",
+    "activite": "salon de coiffure",
+    "adresse": "Lot II B 12, Ankadifotsy, Antananarivo",
+    "telephone": "034 00 000 00"
+  },
+  "agent": {
+    "nom": "Lova",
+    "ton": "Tu es chaleureuse et brève. Tu vouvoies le client. Deux phrases au maximum."
+  },
+  "horaires": {
+    "lundi": [],
+    "mardi": ["08:30-12:00", "14:00-18:00"],
+    "mercredi": ["08:30-12:00", "14:00-18:00"],
+    "jeudi": ["08:30-12:00", "14:00-18:00"],
+    "vendredi": ["08:30-12:00", "14:00-18:00"],
+    "samedi": ["08:30-13:00"],
+    "dimanche": []
+  },
+  "duree_rdv_minutes": 30,
+  "faq": [
+    {"question": "Combien coûte une coupe ?",
+     "reponse": "Femme : 25 000 Ar. Homme : 10 000 Ar. Enfant (moins de 12 ans) : 8 000 Ar."},
+    {"question": "Quels moyens de paiement acceptez-vous ?",
+     "reponse": "Espèces, MVola et Orange Money. Pas de carte bancaire."},
+    {"question": "Jusqu'à quand peut-on annuler un rendez-vous ?",
+     "reponse": "Sans frais jusqu'à 2 heures avant le rendez-vous."},
+    {"question": "Peut-on venir sans rendez-vous ?",
+     "reponse": "Oui, s'il reste un créneau libre. La réservation est conseillée le samedi."},
+    {"question": "Combien coûtent une coloration et des tresses ?",
+     "reponse": "Coloration : dès 40 000 Ar. Tresses : dès 30 000 Ar selon la longueur."},
+    {"question": "Y a-t-il un parking ?",
+     "reponse": "Oui, un parking gratuit pour voitures et deux-roues devant le salon."}
+  ]
+}
