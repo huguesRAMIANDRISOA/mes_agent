@@ -7,6 +7,17 @@ les montants, les écritures en base, les refus, et les phrases renvoyées au cl
 Construits avec LangChain / LangGraph. Par défaut le modèle est **Ollama** (gratuit, local,
 rien ne sort du réseau) ; une clé d'API peut le remplacer via `.env`.
 
+## À qui c'est destiné
+
+Ces projets sont **pédagogiques**. Ils s'adressent aux *IA engineers* qui veulent apprendre à
+construire des agents : voir un graphe se dessiner, comprendre où placer une pause, pourquoi un
+montant ne doit jamais sortir du modèle, comment mesurer un agent au lieu de le croire sur parole.
+C'est pour cela que le code est commenté ligne à ligne et que chaque projet porte son banc d'essai.
+
+Ce n'est **pas** un produit, et il n'y a derrière aucun but commercial. Rien ici n'est prêt pour la
+production : les données sont fictives, l'authentification et la persistance sont réduites au
+minimum nécessaire à la démonstration. À lire, à exécuter, à démonter — pas à déployer tel quel.
+
 ## Les projets
 
 | Dossier | Ce que fait l'agent | Pour le lancer |
